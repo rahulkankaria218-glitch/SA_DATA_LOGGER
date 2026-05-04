@@ -1,0 +1,5 @@
+../CUSTOM_DRIVE/SIM_MODULE/sim.c:29:6:HAL_UART_RxCpltCallback	16	static
+../CUSTOM_DRIVE/SIM_MODULE/sim.c:43:6:SIM_SendCommand	16	static
+../CUSTOM_DRIVE/SIM_MODULE/sim.c:49:5:SIM_CheckResponse	16	static
+../CUSTOM_DRIVE/SIM_MODULE/sim.c:61:6:init_sim	8	static
+../CUSTOM_DRIVE/SIM_MODULE/sim.c:75:6:sim_main_runnable	16	static

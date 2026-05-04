@@ -1,0 +1,3 @@
+../CUSTOM_DRIVE/DISPLAY_MODULE/display.c:131:6:display_init	4	static
+../CUSTOM_DRIVE/DISPLAY_MODULE/display.c:132:6:display_fill_color	16	static
+../CUSTOM_DRIVE/DISPLAY_MODULE/display.c:133:6:display_draw_pixel	16	static
